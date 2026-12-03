@@ -8,12 +8,15 @@ INCLUDEPATH += $$PWD/src
 
 SOURCES += \
     src/main.cpp \
-    src/ui/MainWindow.cpp
+    src/ui/MainWindow.cpp \
+    src/ui/DashboardPage.cpp
 
 HEADERS += \
-    src/ui/MainWindow.h
+    src/ui/MainWindow.h \
+    src/ui/DashboardPage.h
 
 FORMS += \
-    src/ui/MainWindow.ui
+    src/ui/MainWindow.ui \
+    src/ui/DashboardPage.ui
 
 RESOURCES += resources/styles.qrc

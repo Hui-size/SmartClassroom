@@ -138,57 +138,7 @@
         <widget class="QStackedWidget" name="pageStack">
          <property name="currentIndex"><number>0</number></property>
          <property name="accessibleName"><string>页面内容</string></property>
-         <widget class="QWidget" name="overviewPlaceholder">
-          <layout class="QVBoxLayout" name="overviewLayout">
-           <property name="leftMargin"><number>30</number></property>
-           <property name="topMargin"><number>24</number></property>
-           <property name="rightMargin"><number>30</number></property>
-           <property name="bottomMargin"><number>30</number></property>
-           <property name="spacing"><number>16</number></property>
-           <item>
-            <widget class="QLabel" name="pageTitle">
-             <property name="text"><string>系统总览</string></property>
-            </widget>
-           </item>
-           <item>
-            <widget class="QFrame" name="placeholderPanel">
-             <property name="frameShape"><enum>QFrame::NoFrame</enum></property>
-             <layout class="QVBoxLayout" name="placeholderLayout">
-              <property name="leftMargin"><number>24</number></property>
-              <property name="topMargin"><number>24</number></property>
-              <property name="rightMargin"><number>24</number></property>
-              <property name="bottomMargin"><number>24</number></property>
-              <property name="spacing"><number>8</number></property>
-              <item>
-               <spacer name="placeholderTopSpacer">
-                <property name="orientation"><enum>Qt::Vertical</enum></property>
-                <property name="sizeHint" stdset="0"><size><width>0</width><height>0</height></size></property>
-               </spacer>
-              </item>
-              <item>
-               <widget class="QLabel" name="placeholderTitle">
-                <property name="text"><string>页面待实现</string></property>
-                <property name="alignment"><set>Qt::AlignCenter</set></property>
-               </widget>
-              </item>
-              <item>
-               <widget class="QLabel" name="placeholderDescription">
-                <property name="text"><string>总览将显示教室和设备状态。</string></property>
-                <property name="alignment"><set>Qt::AlignCenter</set></property>
-                <property name="wordWrap"><bool>true</bool></property>
-               </widget>
-              </item>
-              <item>
-               <spacer name="placeholderBottomSpacer">
-                <property name="orientation"><enum>Qt::Vertical</enum></property>
-                <property name="sizeHint" stdset="0"><size><width>0</width><height>0</height></size></property>
-               </spacer>
-              </item>
-             </layout>
-            </widget>
-           </item>
-          </layout>
-         </widget>
+         <widget class="DashboardPage" name="dashboardPage"/>
         </widget>
        </item>
       </layout>
@@ -197,6 +147,13 @@
    </layout>
   </widget>
  </widget>
+ <customwidgets>
+  <customwidget>
+   <class>DashboardPage</class>
+   <extends>QWidget</extends>
+   <header>ui/DashboardPage.h</header>
+  </customwidget>
+ </customwidgets>
  <resources/>
  <connections/>
 </ui>

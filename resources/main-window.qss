@@ -54,19 +54,48 @@ QLabel#pageTitle {
     font-weight: bold;
 }
 
-QFrame#placeholderPanel {
-    background-color: #ffffff;
-    border: 1px solid #d8e3ee;
-    border-radius: 10px;
+QLabel#dashboardDataState {
+    color: #445a70;
+    font-size: 10pt;
 }
 
-QLabel#placeholderTitle {
-    color: #223c56;
-    font-size: 16pt;
+QFrame[dashboardCard="true"], QFrame[dashboardPanel="true"] {
+    background-color: #ffffff;
+    border: 1px solid #d8e3ee;
+    border-radius: 8px;
+}
+
+QLabel[metricCaption="true"] {
+    color: #445a70;
+    font-size: 10pt;
+}
+
+QLabel[metricNumber="true"] {
+    color: #152b43;
+    font-size: 22pt;
     font-weight: bold;
 }
 
-QLabel#placeholderDescription {
+QLabel[panelHeading="true"] {
+    color: #223c56;
+    font-size: 13pt;
+    font-weight: bold;
+}
+
+QLabel[emptyMessage="true"] {
     color: #445a70;
     font-size: 11pt;
+}
+
+QFrame[dashboardPanel="true"] QTableView {
+    color: #223c56;
+    background-color: #ffffff;
+    alternate-background-color: #f3f7fb;
+}
+
+QFrame[dashboardPanel="true"] QHeaderView::section {
+    color: #445a70;
+    background-color: #f3f7fb;
+    border: 0;
+    padding: 6px 8px;
 }
