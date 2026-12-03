@@ -38,49 +38,49 @@
           <property name="bottomMargin"><number>0</number></property>
           <property name="spacing"><number>5</number></property>
           <item>
-           <widget class="QLabel" name="overviewNav">
+           <widget class="QPushButton" name="overviewNav">
             <property name="text"><string>系统总览</string></property>
             <property name="minimumSize"><size><width>0</width><height>42</height></size></property>
            </widget>
           </item>
           <item>
-           <widget class="QLabel" name="classroomNav">
+           <widget class="QPushButton" name="classroomNav">
             <property name="text"><string>教室管理</string></property>
             <property name="minimumSize"><size><width>0</width><height>42</height></size></property>
            </widget>
           </item>
           <item>
-           <widget class="QLabel" name="deviceNav">
+           <widget class="QPushButton" name="deviceNav">
             <property name="text"><string>设备控制</string></property>
             <property name="minimumSize"><size><width>0</width><height>42</height></size></property>
            </widget>
           </item>
           <item>
-           <widget class="QLabel" name="sceneNav">
+           <widget class="QPushButton" name="sceneNav">
             <property name="text"><string>场景联动</string></property>
             <property name="minimumSize"><size><width>0</width><height>42</height></size></property>
            </widget>
           </item>
           <item>
-           <widget class="QLabel" name="scheduleNav">
+           <widget class="QPushButton" name="scheduleNav">
             <property name="text"><string>定时任务</string></property>
             <property name="minimumSize"><size><width>0</width><height>42</height></size></property>
            </widget>
           </item>
           <item>
-           <widget class="QLabel" name="timetableNav">
+           <widget class="QPushButton" name="timetableNav">
             <property name="text"><string>课程表管理</string></property>
             <property name="minimumSize"><size><width>0</width><height>42</height></size></property>
            </widget>
           </item>
           <item>
-           <widget class="QLabel" name="logNav">
+           <widget class="QPushButton" name="logNav">
             <property name="text"><string>通信日志</string></property>
             <property name="minimumSize"><size><width>0</width><height>42</height></size></property>
            </widget>
           </item>
           <item>
-           <widget class="QLabel" name="alarmHistoryNav">
+           <widget class="QPushButton" name="alarmHistoryNav">
             <property name="text"><string>告警与历史记录</string></property>
             <property name="minimumSize"><size><width>0</width><height>42</height></size></property>
            </widget>
@@ -119,6 +119,9 @@
            <widget class="QLabel" name="headerTitle">
             <property name="text"><string>智慧教室设备管理与集中控制平台</string></property>
            </widget>
+          </item>
+          <item alignment="Qt::AlignVCenter">
+           <widget class="QLabel" name="headerPageTitle"/>
           </item>
           <item>
            <spacer name="headerSpacer">

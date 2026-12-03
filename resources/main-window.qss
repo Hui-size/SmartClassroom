@@ -9,19 +9,33 @@ QLabel#sidebarTitle {
     padding-left: 11px;
 }
 
-QWidget#navigation QLabel {
+QWidget#navigation QPushButton {
     color: #c7d4e1;
+    background-color: transparent;
+    border: 1px solid transparent;
+    border-left-width: 3px;
+    border-radius: 5px;
     font-size: 11pt;
-    padding-left: 14px;
+    padding-left: 11px;
+    text-align: left;
 }
 
-QWidget#navigation QLabel#overviewNav {
+QWidget#navigation QPushButton:hover {
+    color: #ffffff;
+    background-color: #1d3852;
+}
+
+QWidget#navigation QPushButton:checked {
     color: #ffffff;
     background-color: #244663;
-    border-left: 3px solid #51c5b5;
-    border-radius: 5px;
+    border-left-color: #51c5b5;
     font-weight: bold;
-    padding-left: 11px;
+}
+
+QWidget#navigation QPushButton:focus {
+    border-top-color: #83a9c4;
+    border-right-color: #83a9c4;
+    border-bottom-color: #83a9c4;
 }
 
 QWidget#workspace {
@@ -37,6 +51,13 @@ QLabel#headerTitle {
     color: #223c56;
     font-size: 12pt;
     font-weight: bold;
+}
+
+QLabel#headerPageTitle {
+    color: #445a70;
+    border-left: 1px solid #d8e3ee;
+    font-size: 10pt;
+    padding-left: 16px;
 }
 
 QLabel#communicationStatus {
@@ -98,4 +119,15 @@ QFrame[dashboardPanel="true"] QHeaderView::section {
     background-color: #f3f7fb;
     border: 0;
     padding: 6px 8px;
+}
+
+QFrame#pagePlaceholder {
+    background-color: #ffffff;
+    border: 1px solid #d8e3ee;
+    border-radius: 8px;
+}
+
+QLabel#placeholderMessage {
+    color: #445a70;
+    font-size: 12pt;
 }
