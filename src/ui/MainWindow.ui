@@ -2,86 +2,197 @@
 <ui version="4.0">
  <class>MainWindow</class>
  <widget class="QMainWindow" name="MainWindow">
-  <property name="geometry">
-   <rect>
-    <x>0</x>
-    <y>0</y>
-    <width>1280</width>
-    <height>800</height>
-   </rect>
-  </property>
-  <property name="minimumSize">
-   <size>
-    <width>1024</width>
-    <height>640</height>
-   </size>
-  </property>
-  <property name="windowTitle">
-   <string>智慧教室设备管理与集中控制平台</string>
-  </property>
+  <property name="geometry"><rect><x>0</x><y>0</y><width>1280</width><height>800</height></rect></property>
+  <property name="minimumSize"><size><width>1024</width><height>640</height></size></property>
+  <property name="windowTitle"><string>智慧教室设备管理与集中控制平台</string></property>
   <widget class="QWidget" name="centralWidget">
-   <property name="styleSheet">
-    <string notr="true">QWidget#centralWidget { background-color: #eef5fa; }
-QLabel#projectNameLabel { color: #14324a; }
-QLabel#initializationLabel { color: #255d69; }</string>
-   </property>
-   <layout class="QVBoxLayout" name="centralLayout">
-    <property name="spacing">
-     <number>14</number>
-    </property>
-    <property name="leftMargin">
-     <number>32</number>
-    </property>
-    <property name="rightMargin">
-     <number>32</number>
-    </property>
+   <layout class="QHBoxLayout" name="centralLayout">
+    <property name="leftMargin"><number>0</number></property>
+    <property name="topMargin"><number>0</number></property>
+    <property name="rightMargin"><number>0</number></property>
+    <property name="bottomMargin"><number>0</number></property>
+    <property name="spacing"><number>0</number></property>
     <item>
-     <spacer name="topSpacer">
-      <property name="orientation">
-       <enum>Qt::Vertical</enum>
-      </property>
-     </spacer>
-    </item>
-    <item>
-     <widget class="QLabel" name="projectNameLabel">
-      <property name="font">
-       <font>
-        <pointsize>28</pointsize>
-        <bold>true</bold>
-       </font>
-      </property>
-      <property name="text">
-       <string>智慧教室设备管理与集中控制平台</string>
-      </property>
-      <property name="alignment">
-       <set>Qt::AlignCenter</set>
-      </property>
-      <property name="wordWrap">
-       <bool>true</bool>
-      </property>
+     <widget class="QWidget" name="sidebar">
+      <property name="minimumSize"><size><width>224</width><height>0</height></size></property>
+      <property name="maximumSize"><size><width>224</width><height>16777215</height></size></property>
+      <property name="accessibleName"><string>侧边导航</string></property>
+      <layout class="QVBoxLayout" name="sidebarLayout">
+       <property name="leftMargin"><number>16</number></property>
+       <property name="topMargin"><number>20</number></property>
+       <property name="rightMargin"><number>16</number></property>
+       <property name="bottomMargin"><number>20</number></property>
+       <property name="spacing"><number>20</number></property>
+       <item>
+        <widget class="QLabel" name="sidebarTitle">
+         <property name="text"><string>智慧教室</string></property>
+         <property name="minimumSize"><size><width>0</width><height>40</height></size></property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QWidget" name="navigation">
+         <layout class="QVBoxLayout" name="navigationLayout">
+          <property name="leftMargin"><number>0</number></property>
+          <property name="topMargin"><number>0</number></property>
+          <property name="rightMargin"><number>0</number></property>
+          <property name="bottomMargin"><number>0</number></property>
+          <property name="spacing"><number>5</number></property>
+          <item>
+           <widget class="QLabel" name="overviewNav">
+            <property name="text"><string>系统总览</string></property>
+            <property name="minimumSize"><size><width>0</width><height>42</height></size></property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QLabel" name="classroomNav">
+            <property name="text"><string>教室管理</string></property>
+            <property name="minimumSize"><size><width>0</width><height>42</height></size></property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QLabel" name="deviceNav">
+            <property name="text"><string>设备控制</string></property>
+            <property name="minimumSize"><size><width>0</width><height>42</height></size></property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QLabel" name="sceneNav">
+            <property name="text"><string>场景联动</string></property>
+            <property name="minimumSize"><size><width>0</width><height>42</height></size></property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QLabel" name="scheduleNav">
+            <property name="text"><string>定时任务</string></property>
+            <property name="minimumSize"><size><width>0</width><height>42</height></size></property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QLabel" name="timetableNav">
+            <property name="text"><string>课程表管理</string></property>
+            <property name="minimumSize"><size><width>0</width><height>42</height></size></property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QLabel" name="logNav">
+            <property name="text"><string>通信日志</string></property>
+            <property name="minimumSize"><size><width>0</width><height>42</height></size></property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QLabel" name="alarmHistoryNav">
+            <property name="text"><string>告警与历史记录</string></property>
+            <property name="minimumSize"><size><width>0</width><height>42</height></size></property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item>
+        <spacer name="sidebarSpacer">
+         <property name="orientation"><enum>Qt::Vertical</enum></property>
+         <property name="sizeHint" stdset="0"><size><width>0</width><height>0</height></size></property>
+        </spacer>
+       </item>
+      </layout>
      </widget>
     </item>
     <item>
-     <widget class="QLabel" name="initializationLabel">
-      <property name="font">
-       <font>
-        <pointsize>14</pointsize>
-       </font>
-      </property>
-      <property name="text">
-       <string>基础工程初始化成功</string>
-      </property>
-      <property name="alignment">
-       <set>Qt::AlignCenter</set>
-      </property>
+     <widget class="QWidget" name="workspace">
+      <layout class="QVBoxLayout" name="workspaceLayout">
+       <property name="leftMargin"><number>0</number></property>
+       <property name="topMargin"><number>0</number></property>
+       <property name="rightMargin"><number>0</number></property>
+       <property name="bottomMargin"><number>0</number></property>
+       <property name="spacing"><number>0</number></property>
+       <item>
+        <widget class="QWidget" name="headerBar">
+         <property name="minimumSize"><size><width>0</width><height>72</height></size></property>
+         <property name="accessibleName"><string>顶部状态栏</string></property>
+         <layout class="QHBoxLayout" name="headerLayout">
+          <property name="leftMargin"><number>30</number></property>
+          <property name="topMargin"><number>0</number></property>
+          <property name="rightMargin"><number>28</number></property>
+          <property name="bottomMargin"><number>0</number></property>
+          <property name="spacing"><number>16</number></property>
+          <item>
+           <widget class="QLabel" name="headerTitle">
+            <property name="text"><string>智慧教室设备管理与集中控制平台</string></property>
+           </widget>
+          </item>
+          <item>
+           <spacer name="headerSpacer">
+            <property name="orientation"><enum>Qt::Horizontal</enum></property>
+            <property name="sizeHint" stdset="0"><size><width>0</width><height>0</height></size></property>
+           </spacer>
+          </item>
+          <item alignment="Qt::AlignVCenter">
+           <widget class="QLabel" name="communicationStatus">
+            <property name="text"><string>通信未启动</string></property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item>
+        <widget class="QStackedWidget" name="pageStack">
+         <property name="currentIndex"><number>0</number></property>
+         <property name="accessibleName"><string>页面内容</string></property>
+         <widget class="QWidget" name="overviewPlaceholder">
+          <layout class="QVBoxLayout" name="overviewLayout">
+           <property name="leftMargin"><number>30</number></property>
+           <property name="topMargin"><number>24</number></property>
+           <property name="rightMargin"><number>30</number></property>
+           <property name="bottomMargin"><number>30</number></property>
+           <property name="spacing"><number>16</number></property>
+           <item>
+            <widget class="QLabel" name="pageTitle">
+             <property name="text"><string>系统总览</string></property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QFrame" name="placeholderPanel">
+             <property name="frameShape"><enum>QFrame::NoFrame</enum></property>
+             <layout class="QVBoxLayout" name="placeholderLayout">
+              <property name="leftMargin"><number>24</number></property>
+              <property name="topMargin"><number>24</number></property>
+              <property name="rightMargin"><number>24</number></property>
+              <property name="bottomMargin"><number>24</number></property>
+              <property name="spacing"><number>8</number></property>
+              <item>
+               <spacer name="placeholderTopSpacer">
+                <property name="orientation"><enum>Qt::Vertical</enum></property>
+                <property name="sizeHint" stdset="0"><size><width>0</width><height>0</height></size></property>
+               </spacer>
+              </item>
+              <item>
+               <widget class="QLabel" name="placeholderTitle">
+                <property name="text"><string>页面待实现</string></property>
+                <property name="alignment"><set>Qt::AlignCenter</set></property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QLabel" name="placeholderDescription">
+                <property name="text"><string>总览将显示教室和设备状态。</string></property>
+                <property name="alignment"><set>Qt::AlignCenter</set></property>
+                <property name="wordWrap"><bool>true</bool></property>
+               </widget>
+              </item>
+              <item>
+               <spacer name="placeholderBottomSpacer">
+                <property name="orientation"><enum>Qt::Vertical</enum></property>
+                <property name="sizeHint" stdset="0"><size><width>0</width><height>0</height></size></property>
+               </spacer>
+              </item>
+             </layout>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+        </widget>
+       </item>
+      </layout>
      </widget>
-    </item>
-    <item>
-     <spacer name="bottomSpacer">
-      <property name="orientation">
-       <enum>Qt::Vertical</enum>
-      </property>
-     </spacer>
     </item>
    </layout>
   </widget>

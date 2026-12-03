@@ -15,3 +15,5 @@ HEADERS += \
 
 FORMS += \
     src/ui/MainWindow.ui
+
+RESOURCES += resources/styles.qrc

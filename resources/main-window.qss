@@ -1,0 +1,72 @@
+QWidget#sidebar {
+    background-color: #152b43;
+}
+
+QLabel#sidebarTitle {
+    color: #ffffff;
+    font-size: 19pt;
+    font-weight: bold;
+    padding-left: 11px;
+}
+
+QWidget#navigation QLabel {
+    color: #c7d4e1;
+    font-size: 11pt;
+    padding-left: 14px;
+}
+
+QWidget#navigation QLabel#overviewNav {
+    color: #ffffff;
+    background-color: #244663;
+    border-left: 3px solid #51c5b5;
+    border-radius: 5px;
+    font-weight: bold;
+    padding-left: 11px;
+}
+
+QWidget#workspace {
+    background-color: #eef3f8;
+}
+
+QWidget#headerBar {
+    background-color: #ffffff;
+    border-bottom: 1px solid #d8e3ee;
+}
+
+QLabel#headerTitle {
+    color: #223c56;
+    font-size: 12pt;
+    font-weight: bold;
+}
+
+QLabel#communicationStatus {
+    background-color: #edf1f5;
+    border: 1px solid #d8e3ee;
+    border-radius: 12px;
+    color: #445a70;
+    font-size: 10pt;
+    padding: 4px 12px;
+}
+
+QLabel#pageTitle {
+    color: #152b43;
+    font-size: 24pt;
+    font-weight: bold;
+}
+
+QFrame#placeholderPanel {
+    background-color: #ffffff;
+    border: 1px solid #d8e3ee;
+    border-radius: 10px;
+}
+
+QLabel#placeholderTitle {
+    color: #223c56;
+    font-size: 16pt;
+    font-weight: bold;
+}
+
+QLabel#placeholderDescription {
+    color: #445a70;
+    font-size: 11pt;
+}
